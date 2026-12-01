@@ -1,0 +1,10 @@
+{
+  "num_sensors": 100,
+  "uav_altitude": 20.0,
+  "uav_speed": 10.0,
+  "transmission_rate_kbps": 50.0,
+  "total_mission_time_s": 919.21,
+  "total_data_collected_kbits": 14852.58,
+  "visited_sensors_count": 44,
+  "waypoints_count": 90
+}
